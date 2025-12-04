@@ -1,0 +1,1 @@
+Untuk mendapatkan asset file jpeg png dan mp4 download dari [p5_assets google drive](https://drive.google.com/drive/folders/1EMq9QVbVhz_4OqcECWEVrpCI1hWLlrh-?usp=sharing) dan taruh semua file/folder di dalam directory p5
